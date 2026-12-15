@@ -2,6 +2,8 @@
 
 I connected three PCs to the Ethernet ports of a WRT300N wireless router. My goal was to have the router assign IPv4 addresses automatically and verify that PC2 could reach the gateway and both peers.
 
+[Download the Packet Tracer lab (.pkt)](https://github.com/emmanueldimuka2-wq/Cisco-Packet-Tracer-DHCP-LAB/raw/refs/heads/main/Cisco_Packet_Tracer_DHCP_Lab.pkt) and open it in Cisco Packet Tracer.
+
 ![Three wired PCs connected to the WRT300N](screenshots/topology.webp)
 
 ## Network settings
