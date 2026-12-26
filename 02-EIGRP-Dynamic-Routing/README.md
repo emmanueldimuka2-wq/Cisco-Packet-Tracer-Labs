@@ -6,14 +6,7 @@ I connected two LANs using Cisco 2911 routers and EIGRP autonomous system 100. E
 
 ## Topology
 
-```mermaid
-flowchart TD
-  A[PC0] --- B[Switch0]
-  B ---|192.168.30.0/24| C[Router0]
-  C ---|10.10.10.0/30| D[Router1]
-  D ---|192.168.40.0/24| E[Switch1]
-  E --- F[PC1]
-```
+![EIGRP topology in Packet Tracer showing two Cisco 2911 routers, each connected to a switch and PC](screenshots/network-topology.webp)
 
 | Device | Interface | IPv4 address | Default gateway |
 |---|---|---|---|
