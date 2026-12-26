@@ -53,8 +53,14 @@ ping 192.168.40.10
 tracert 192.168.40.10
 ```
 
-The first ping request timed out. Three replies returned in 1 ms or less, giving 25% loss across four requests. Initial ARP resolution could explain the timeout. A repeat ping would check whether loss persists.
+The first ping request timed out. Three replies returned in 1 ms or less, giving 25% loss across four requests. Initial ARP resolution could explain the timeout. The cause was not confirmed.
 
 The trace reached Router0 (192.168.30.1), Router1 (10.10.10.2), then PC1 (192.168.40.10). The switches forward Ethernet frames without decrementing the IP time to live, so they do not appear as hops.
 
 ![PC0 ping results and three-hop trace to PC1](screenshots/connectivity.png)
+
+### Repeat ping
+
+I repeated the ping from PC0 to 192.168.40.10. All four requests received replies (0% loss). Round-trip times ranged from 3 to 15 ms and averaged 9 ms. The initial timeout did not recur during this test.
+
+![PC0 received all four replies from PC1](screenshots/repeat-ping.png)
